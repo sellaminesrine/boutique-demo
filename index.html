@@ -40,9 +40,7 @@ h1,h2,h3,.logo{font-family:'Reem Kufi','Tajawal',sans-serif}
 .feat{flex:1;min-width:210px;background:#fff;border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 30px rgba(91,21,68,.1);border:1px solid var(--line)}
 .feat i{color:var(--gold);font-size:1.5rem}
 .feat b{display:block;color:var(--plum);font-size:.95rem}
-.feat small{color:var(--muted)}
-
-/* ---- products ---- */
+.feat small{color:var(--muted)}/* ---- products ---- */
 .container{max-width:1150px;margin:50px auto;padding:0 20px}
 .section-title{text-align:center;margin-bottom:34px;font-size:1.8rem;color:var(--plum);position:relative;padding-bottom:16px}
 .section-title::after{content:"";position:absolute;bottom:0;right:50%;transform:translateX(50%);width:70px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--gold),var(--gold2))}
@@ -66,9 +64,7 @@ h1,h2,h3,.logo{font-family:'Reem Kufi','Tajawal',sans-serif}
 /* ---- footer ---- */
 footer{background:#2b0a20;color:#e9d9e2;text-align:center;padding:34px 20px;margin-top:60px}
 footer b{color:var(--gold2);font-family:'Reem Kufi',sans-serif;font-size:1.2rem}
-footer p{opacity:.75;font-size:.9rem;margin-top:6px}
-
-/* ---- modals ---- */
+footer p{opacity:.75;font-size:.9rem;margin-top:6px}/* ---- modals ---- */
 .modal{display:none;position:fixed;inset:0;background:rgba(43,10,32,.55);backdrop-filter:blur(5px);justify-content:center;align-items:center;z-index:200}
 .modal-content{background:#fff;padding:30px;border-radius:24px;width:92%;max-width:520px;max-height:90vh;overflow-y:auto;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:pop .3s ease}
 @keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
@@ -88,9 +84,7 @@ input:focus,select:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 
 .btn.red{background:#d9455c}.btn.blue{background:#3b6fe0}.btn.green{background:#1f9d62}
 .ok-box h2{color:#198754;margin:10px 0}
 .wa-btn{display:block;background:linear-gradient(135deg,#1ebe5a,#25d366);color:#fff;text-decoration:none;padding:14px;border-radius:14px;font-weight:700;margin:14px 0;box-shadow:0 10px 22px rgba(37,211,102,.35)}
-.det p{margin:6px 0}
-
-/* ---- dashboard ---- */
+.det p{margin:6px 0}/* ---- dashboard ---- */
 .stats-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
 .card{padding:18px 12px;border-radius:16px;color:#fff;text-align:center;box-shadow:0 10px 22px rgba(0,0,0,.12)}
 .card h4{font-weight:500;opacity:.9;font-size:.9rem}
@@ -123,7 +117,19 @@ input:focus,select:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 
  .modal-content{padding:20px}
  .row>*{min-width:100%}
  .ship-grid{grid-template-columns:1fr}
-
+}
+.add-photo-box {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 14px;
+  border: 1.5px dashed #c9a24b;
+  background: #f5ebf2;
+  color: #5b1544;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  cursor: pointer;
 }
 </style>
 </head>
@@ -150,9 +156,7 @@ input:focus,select:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 
   <h3 class="section-title">التشكيلة الجديدة</h3>
   <div class="products-grid" id="products-grid"></div>
 </main>
-<footer><b>متجر الأناقة والجمال</b><p>© 2026 — جميع الحقوق محفوظة</p></footer>
-
-<div class="modal" id="cart-modal"><div class="modal-content">
+<footer><b>متجر الأناقة والجمال</b><p>© 2026 — جميع الحقوق محفوظة</p></footer><div class="modal" id="cart-modal"><div class="modal-content">
   <span class="close-btn" onclick="closeM('cart-modal')">&times;</span>
   <h3 style="margin-bottom:15px">سلة الطلبات ومعلومات التوصيل</h3>
   <div id="cart-items" style="margin-bottom:15px"></div>
@@ -204,9 +208,7 @@ input:focus,select:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 
     </div>
     <div id="tab-content"></div>
   </div>
-</div></div>
-
-<script>
+</div></div><script>
 const W=["أدرار","الشلف","الأغواط","أم البواقي","باتنة","بجاية","بسكرة","بشار","البليدة","البويرة","تمنراست","تبسة","تلمسان","تيارت","تيزي وزو","الجزائر العاصمة","الجلفة","جيجل","سطيف","سعيدة","سكيكدة","سيدي بلعباس","عنابة","قالمة","قسنطينة","المدية","مستغانم","المسيلة","معسكر","ورقلة","وهران","البيض","إليزي","برج بوعريريج","بومرداس","الطارف","تندوف","تيسمسيلت","الوادي","خنشلة","سوق أهراس","تيبازة","ميلة","عين الدفلى","النعامة","عين تموشنت","غرداية","غليزان","تيميمون","برج باجي مختار","أولاد جلال","بني عباس","عين صالح","عين قزام","تقرت","جانت","المغير","المنيعة"];
 const STATUS=["قيد التأكيد","تم الاتصال","تم الشحن","مستلم","ملغى"];
 const LOW=3;
@@ -232,14 +234,13 @@ const waNum=n=>{n=String(n).replace(/\D/g,'');return n.startsWith('0')?'213'+n.s
 function renderShop(){
   $('products-grid').innerHTML=products.map(p=>{const sz=opts(p.sizes),cl=opts(p.colors);return `
   <div class="product-card">
-   <div class="product-icon-box">${p.img?<img src="${p.img}" alt="">:<i class="fa-solid ${p.icon||'fa-shirt'}"></i>}</div>
+    <div class="product-icon-box">${p.img?<img src="${p.img}" alt="">:<i class="fa-solid ${p.icon||'fa-shirt'}"></i>}</div>
     <div class="product-info">
       <div class="product-title">${esc(p.name)}</div>
       <div class="product-price">${p.price} دج</div>
       <div class="stock ${p.stock<=LOW?'low':''}">${p.stock<=0?'نفدت الكمية':'المتوفر: '+p.stock}</div>
-      ${(sz.length||cl.length)?`<div class="variant">${sz.length?`<select id="sz-${p.id}">${sz.map(o=>`<option value="${esc(o)}">المقاس: ${esc(o)}</option>`).join('')}</select>`:''}${cl.length?`<select id="cl-${p.id}">${cl.map(o=>`<option value="${esc(o)}">اللون: ${esc(o)}</option>`).join('')}</select>`:''}</div>`:''}
-      <button class="add-btn" ${p.stock<=0?'disabled':''} onclick="addToCart(${p.id})">أضف للسلة 🛒</button>
-    </div></div>`}).join('')||'<p>لا توجد منتجات حاليا.</p>';
+      ${(sz.length||cl.length)?<div class="variant">${sz.length?<select id="sz-${p.id}">${sz.map(o=><option value="${esc(o)}">المقاس: ${esc(o)}</option>).join('')}</select>:''}${cl.length?<select id="cl-${p.id}">${cl.map(o=><option value="${esc(o)}">اللون: ${esc(o)}</option>).join('')}</select>:''}</div>:''}
+      <button class="add-btn" ${p.stock<=0?'disabled':''} onclick="addToCart(${p.id})">أضف للسلة 🛒</button></div></div>`}).join('')'<p>لا توجد منتجات حاليا.</p>';
 }
 function fillWilayas(){
   $('cust-wilaya').innerHTML='<option value="0">اختر الولاية لحساب التوصيل...</option>'+
@@ -334,28 +335,27 @@ function tabOrders(){
     <button class="btn green" style="flex:0 0 auto" onclick="exportCSV()"><i class="fa-solid fa-file-excel"></i> تحميل Excel</button>
   </div>
   <div class="tbl-wrap"><table class="orders-table"><thead><tr><th>#</th><th>الزبون</th><th>الهاتف</th><th>الولاية</th><th>المنتجات</th><th>المبلغ</th><th>الحالة</th><th></th></tr></thead><tbody>
-  ${list.map(o=>`<tr><td>${o.no||''}</td><td>${esc(o.name)}</td><td>${esc(o.phone)}</td><td>${W[o.wilaya-1]}</td>
+  ${list.map(o=>`<tr><td>${o.no''}</td><td>${esc(o.name)}</td><td>${esc(o.phone)}</td><td>${W[o.wilaya-1]}</td>
    <td>${o.items.map(label).join('، ')}</td><td>${o.total} دج</td>
-   <td><select onchange="setStatus(${o.id},this.value)">${STATUS.map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></td>
-   <td><button class="btn" onclick="showOrder(${o.id})">تفاصيل</button> <a class="btn green" style="text-decoration:none;display:inline-block" target="_blank" rel="noopener" href="https://wa.me/${waNum(o.phone)}"><i class="fa-brands fa-whatsapp"></i></a> <button class="btn blue" onclick="editOrder(${o.id})">تعديل</button> <button class="btn red" onclick="delOrder(${o.id})">حذف</button></td></tr>`).join('')||'<tr><td colspan="8">لا توجد طلبيات.</td></tr>'}
+   <td><select onchange="setStatus(${o.id},this.value)">${STATUS.map(s=><option ${s===o.status?'selected':''}>${s}</option>).join('')}</select></td>
+   <td><button class="btn" onclick="showOrder(${o.id})">تفاصيل</button> <a class="btn green" style="text-decoration:none;display:inline-block" target="_blank" rel="noopener" href="https://wa.me/${waNum(o.phone)}"><i class="fa-brands fa-whatsapp"></i></a> <button class="btn blue" onclick="editOrder(${o.id})">تعديل</button> <button class="btn red" onclick="delOrder(${o.id})">حذف</button></td></tr>`).join('')'<tr><td colspan="8">لا توجد طلبيات.</td></tr>'}
   </tbody></table></div>`;
 }
 function orderHTML(o){
-  return `<h3>طلب #${o.no||''}</h3><p>${esc(o.date)} — <b>${esc(o.status)}</b></p><hr style="margin:8px 0">
+  return `<h3>طلب #${o.no''}</h3><p>${esc(o.date)} — <b>${esc(o.status)}</b></p><hr style="margin:8px 0">
   <p><b>الزبون:</b> ${esc(o.name)}</p><p><b>الهاتف:</b> ${esc(o.phone)}</p>
   <p><b>الولاية:</b> ${W[o.wilaya-1]}</p><p><b>العنوان:</b> ${esc(o.addr)}</p><hr style="margin:8px 0">
-  ${o.items.map(i=>`<p>${label(i)} — ${i.price*i.qty} دج</p>`).join('')}<hr style="margin:8px 0">
+  ${o.items.map(i=><p>${label(i)} — ${i.price*i.qty} دج</p>).join('')}<hr style="margin:8px 0">
   <p>التوصيل: ${o.ship} دج</p><p><b>المجموع المطلوب من الزبون: ${o.total} دج</b></p>`;
 }
 function showOrder(id){
   const o=orders.find(x=>x.id===id);
-  $('order-det').innerHTML=orderHTML(o)+`<div class="row" style="margin-top:12px"><button class="btn green" onclick="printOrder(${id})"><i class="fa-solid fa-print"></i> طباعة بون التوصيل</button></div>`;
+  $('order-det').innerHTML=orderHTML(o)+<div class="row" style="margin-top:12px"><button class="btn green" onclick="printOrder(${id})"><i class="fa-solid fa-print"></i> طباعة بون التوصيل</button></div>;
   openM('order-modal');
 }
 function printOrder(id){
   const o=orders.find(x=>x.id===id), w=window.open('','_blank');
-  if(!w){alert("المتصفح منع النافذة، اسمح بالنوافذ المنبثقة.");return}
-  w.document.write(`<html dir="rtl" lang="ar"><head><meta charset="UTF-8"><title>طلب ${o.no||''}</title><style>body{font-family:Tahoma,sans-serif;padding:20px;max-width:420px}p{margin:6px 0}</style></head><body>${orderHTML(o)}</body></html>`);
+  if(!w){alert("المتصفح منع النافذة، اسمح بالنوافذ المنبثقة.");return}w.document.write(<html dir="rtl" lang="ar"><head><meta charset="UTF-8"><title>طلب ${o.no||''}</title><style>body{font-family:Tahoma,sans-serif;padding:20px;max-width:420px}p{margin:6px 0}</style></head><body>${orderHTML(o)}</body></html>);
   w.document.close();w.focus();w.print();
 }
 function adjustStock(o,sign){o.items.forEach(i=>{const p=products.find(x=>x.id===i.pid);if(p)p.stock+=sign*i.qty});save('bq_products',products)}
@@ -375,25 +375,25 @@ function editOrder(id){
   const n=prompt("الاسم واللقب:",o.name); if(n===null)return;
   const p=prompt("رقم الهاتف:",o.phone); if(p===null)return;
   if(!/^0[567]\d{8}$/.test(p.trim())){alert("رقم الهاتف غير صحيح.");return}
-  o.name=n.trim()||o.name;o.phone=p.trim();save('bq_orders',orders);renderAdmin();
+  o.name=n.trim()o.name;o.phone=p.trim();save('bq_orders',orders);renderAdmin();
 }
 function exportCSV(){
   const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
   const rows=[["رقم","التاريخ","الزبون","الهاتف","الولاية","العنوان","المنتجات","التوصيل","المبلغ","الربح","الحالة"]]
-   .concat(orders.map(o=>[o.no||'',o.date,o.name,o.phone,W[o.wilaya-1],o.addr,o.items.map(plain).join(' | '),o.ship,o.total,o.profit,o.status]));
+   .concat(orders.map(o=>[o.no'',o.date,o.name,o.phone,W[o.wilaya-1],o.addr,o.items.map(plain).join(' | '),o.ship,o.total,o.profit,o.status]));
   const blob=new Blob(["\uFEFF"+rows.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv;charset=utf-8'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='orders.csv';a.click();
 }
 function tabProds(){
-  const e=products.find(p=>p.id===editId)||{name:'',price:'',cost:'',stock:'',sizes:'',colors:''};
+  const e=products.find(p=>p.id===editId){name:'',price:'',cost:'',stock:'',sizes:'',colors:''};
   $('tab-content').innerHTML=`
   <h4>${editId?'تعديل منتج':'إضافة منتج جديد'}</h4>
   <div class="row"><input id="p-name" placeholder="اسم المنتج" value="${esc(e.name)}"><input id="p-price" type="number" min="0" placeholder="سعر البيع" value="${e.price}"></div>
   <div class="row"><input id="p-cost" type="number" min="0" placeholder="سعر التكلفة (الشراء)" value="${e.cost}"><input id="p-stock" type="number" min="0" placeholder="الكمية المتوفرة" value="${e.stock}"></div>
-  <div class="row"><input id="p-sizes" placeholder="المقاسات مفصولة بفاصلة: S,M,L (اختياري)" value="${esc(e.sizes||'')}"><input id="p-colors" placeholder="الألوان مفصولة بفاصلة: أسود,بيج (اختياري)" value="${esc(e.colors||'')}"></div>
+  <div class="row"><input id="p-sizes" placeholder="المقاسات مفصولة بفاصلة: S,M,L (اختياري)" value="${esc(e.sizes'')}"><input id="p-colors" placeholder="الألوان مفصولة بفاصلة: أسود,بيج (اختياري)" value="${esc(e.colors||'')}"></div>
   <div class="row"><input id="p-img" type="file" accept="image/*" onchange="pickImg(this)"><button class="btn green" style="flex:0 0 auto" onclick="saveProduct()">${editId?'حفظ التعديل':'إضافة'}</button>${editId?'<button class="btn" style="flex:0 0 auto" onclick="editId=null;tmpImg=\'\';tabProds()">إلغاء</button>':''}</div>
   <div class="tbl-wrap"><table class="orders-table"><thead><tr><th></th><th>المنتج</th><th>البيع</th><th>التكلفة</th><th>الكمية</th><th></th></tr></thead><tbody>
-  ${products.map(p=>`<tr><td>${p.img?`<img class="thumb" src="${p.img}">`:`<i class="fa-solid ${p.icon||'fa-shirt'}"></i>`}</td><td>${esc(p.name)}</td><td>${p.price}</td><td>${p.cost}</td>
+  ${products.map(p=><tr><td>${p.img?<img class="thumb" src="${p.img}">:<i class="fa-solid ${p.icon||'fa-shirt'}"></i>`}</td><td>${esc(p.name)}</td><td>${p.price}</td><td>${p.cost}</td>
    <td style="${p.stock<=LOW?'color:#dc3545;font-weight:bold':''}">${p.stock}</td>
    <td><button class="btn blue" onclick="startEdit(${p.id})">تعديل</button> <button class="btn red" onclick="delProduct(${p.id})">حذف</button></td></tr>`).join('')}
   </tbody></table></div>`;
@@ -405,8 +405,7 @@ function pickImg(inp){
 }
 function startEdit(id){editId=id;tmpImg=products.find(p=>p.id===id).img||'';tabProds()}
 function saveProduct(){
-  const name=$('p-name').value.trim(),price=+$('p-price').value,cost=+$('p-cost').value,stock=parseInt($('p-stock').value);
-  if(!name||!(price>0)||isNaN(cost)||cost<0||isNaN(stock)||stock<0){alert("عمّر كل الحقول بقيم صحيحة.");return}
+  const name=$('p-name').value.trim(),price=+$('p-price').value,cost=+$('p-cost').value,stock=parseInt($('p-stock').value);if(!name||!(price>0)||isNaN(cost)||cost<0||isNaN(stock)||stock<0){alert("عمّر كل الحقول بقيم صحيحة.");return}
   const cl=v=>v.split(/[,،]/).map(x=>x.trim()).filter(Boolean).join(','), sizes=cl($('p-sizes').value), colors=cl($('p-colors').value);
   if(editId){Object.assign(products.find(p=>p.id===editId),{name,price,cost,stock,img:tmpImg,sizes,colors})}
   else products.push({id:Date.now(),name,price,cost,stock,icon:"fa-shirt",img:tmpImg,sizes,colors});
@@ -418,7 +417,7 @@ function delProduct(id){
 }
 function tabShip(){
   $('tab-content').innerHTML=`<p style="margin-bottom:10px">سعر التوصيل لكل ولاية (دج) — يتحفظ تلقائيا:</p><div class="ship-grid">
-  ${W.map((n,i)=>`<label>${i+1} - ${n}<input type="number" min="0" value="${ship[i+1]}" onchange="setShip(${i+1},this.value)"></label>`).join('')}</div>`;
+  ${W.map((n,i)=><label>${i+1} - ${n}<input type="number" min="0" value="${ship[i+1]}" onchange="setShip(${i+1},this.value)"></label>).join('')}</div>`;
 }
 function setShip(i,v){ship[i]=Math.max(0,parseInt(v)||0);save('bq_ship',ship);fillWilayas()}
 function tabSett(){
@@ -438,8 +437,6 @@ function changePass(){
 }
 
 fillWilayas();renderShop();renderCart();
-
-
 </script>
 </body>
 </html>

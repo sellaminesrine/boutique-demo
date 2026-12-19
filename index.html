@@ -124,6 +124,19 @@ input:focus,select:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 
  .row>*{min-width:100%}
  .ship-grid{grid-template-columns:1fr}
 }
+ .add-photo-box {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 14px;
+  border: 1.5px dashed #c9a24b;
+  background: #f5ebf2;
+  color: #5b1544;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  cursor: pointer;
+}
 </style>
 </head>
 <body>
@@ -231,7 +244,7 @@ const waNum=n=>{n=String(n).replace(/\D/g,'');return n.startsWith('0')?'213'+n.s
 function renderShop(){
   $('products-grid').innerHTML=products.map(p=>{const sz=opts(p.sizes),cl=opts(p.colors);return `
   <div class="product-card">
-    <div class="product-icon-box">${p.img?`<img src="${p.img}" alt="">`:`<i class="fa-solid ${p.icon||'fa-shirt'}"></i>`}</div>
+   <div class="product-icon-box">${p.img?<img src="${p.img}" alt="">:<label class="add-photo-box">أضف صورة<input type="file" accept="image/*" hidden onchange="previewPhoto(this)"></label>}</div>
     <div class="product-info">
       <div class="product-title">${esc(p.name)}</div>
       <div class="product-price">${p.price} دج</div>
@@ -437,6 +450,15 @@ function changePass(){
 }
 
 fillWilayas();renderShop();renderCart();
+
+function previewPhoto(input) {
+  const file = input.files && input.files[0];
+  if (!file) return;
+  const box = input.closest('.add-photo-box');
+  const url = URL.createObjectURL(file);
+  box.innerHTML = <img src="${url}" alt="صورة المنتج" style="width:100%;height:100%;object-fit:cover;border-radius:14px;">;
+}
+
 </script>
 </body>
 </html>
